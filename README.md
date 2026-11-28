@@ -28,7 +28,7 @@ java -DWORDS_PATH="C:\dict\words.csv" -DWORD_FROM=2 -DWORDS_COUNT=10 -jar Test-j
 ## Сборка
 
 ```bash
-mvn package
+mvn clean package -DskipTests
 ```
 
 В результате создаётся исполняемый JAR с зависимостями
